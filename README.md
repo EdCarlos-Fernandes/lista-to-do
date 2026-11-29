@@ -1,19 +1,25 @@
-# lista-to-do-CRUD
+# Lista de tarefas com busca
 
-Um INPUT que vc poderá digitar palavras e números,
+Lista de tarefas em JavaScript puro, com criação, seleção, pesquisa e exclusão de itens.
 
-Abaixo do INPUT vc notará um contador de teclas digitadas,
+**Teste online:** [devfernandes.com.br/projetos/listaComBotoes/](https://devfernandes.com.br/projetos/listaComBotoes/)
 
-Logo abaixo terá dois botões, um para ADICIONAR outro para SELECIONAR
+![Tela do projeto](docs/tela.png)
 
-Clicando no botão de ADICIONAR, se tiver algo digitado no INPUT será adicionado imediatamente à lista
-Clicando no botão de SELECIONAR, caso tenha selecionado algum item que ja esteja na lista, irá aparecer um "alert" mostrando o que o item selecionado diz.
+## Funcionalidades
 
-Mais abaixo verá um segundo INPUT e abaixo dele um botão simples para pesquisa
-Adicione itens à lista e logo após digite o que deseja pesquisar, caso tenha algo parecido com o que foi pesquisado, aparecerá uma mensagem informando que o item pesquisado se encontra realmente na lista ou não.
+- Adicionar itens pelo campo de texto, que conta os caracteres digitados.
+- Selecionar um item e ver o conteúdo dele.
+- Pesquisar se um item está na lista.
+- Excluir cada item pelo ícone de lixeira.
+- Layout responsivo, com a lista rolando por dentro no celular.
 
-Por ultimo a lista onde os itens adicionados irão aparecer, os itens poderão ser selecionados, e também cada iten irá conter uma lixeira, caso queira excluir o item da lista basta clicar na lixeira
+## Tecnologias
 
+HTML, CSS e JavaScript (manipulação do DOM).
 
+## Como rodar
 
-![Badge Finalizado](https://img.shields.io/static/v1?label=STATUS&message=Finalizado&color=GREEN&style=for-the-badge)
+Não precisa instalar nada: baixe o repositório e abra o `index.html` no navegador.
+
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
